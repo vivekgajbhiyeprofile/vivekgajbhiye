@@ -155,7 +155,7 @@ and relocation.
 
 ### Computacenter
 
-**Software Engineer**
+**Sr. Software Engineer / Team Lead**
 
 March 2022 - Present | Remote
 
